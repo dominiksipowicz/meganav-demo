@@ -77,6 +77,8 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+To verify the production build locally, run `pnpm build`.
+
 ## Technical Implementation
 
 The demo uses several Next.js features:
