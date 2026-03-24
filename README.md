@@ -63,7 +63,19 @@ To verify the CSS-first implementation and its benefits:
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
+
+```bash
+npm install
+# or
+yarn
+# or
+pnpm install
+# or
+bun install
+```
+
+Then run the development server:
 
 ```bash
 npm run dev
